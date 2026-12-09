@@ -1,0 +1,66 @@
+{
+  "url": "https://plucklive.com/for/skincare",
+  "generatedAt": "2026-12-09T07:53:07.550Z",
+  "page": {
+    "title": "Pluck for Skincare & Serums | Interactive AI TikTok Shop Host",
+    "description": "24/7 AI video hosts that answer skincare ingredient questions live. Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos.",
+    "price": null,
+    "currency": null,
+    "headings": [
+      "# 24/7 AI video hosts that answer skincare ingredient questions live",
+      "## Top shopper questions answered live for Skincare & Serums",
+      "## Explore other ecommerce verticals"
+    ]
+  },
+  "product": {
+    "title": "Pluck for Skincare & Serums | Interactive AI TikTok Shop Host",
+    "brand": "Plucklive",
+    "priceUsd": 29,
+    "currency": "USD",
+    "variants": [
+      {
+        "id": "v-default",
+        "label": "Standard",
+        "priceCents": 2900,
+        "inStock": true
+      }
+    ],
+    "facts": [
+      "24/7 AI video hosts that answer skincare ingredient questions live.",
+      "Paste any Shopify or TikTok Shop URL to launch a grounded AI voice host and export 9:16 TikTok MP4 videos."
+    ]
+  },
+  "seoGeo": {
+    "score": 86,
+    "grade": "B",
+    "fixes": [
+      "Set meta description to 90-170 chars (currently 174)."
+    ],
+    "hasLlmsTxt": true,
+    "aiCrawlersBlocked": []
+  },
+  "hooks": [
+    {
+      "hook": "Stop scrolling if you still buy Pluck for Skincare & Serums | Interactive AI TikTok Shop Host without checking this.",
+      "score": 1.18,
+      "verdict": "average"
+    },
+    {
+      "hook": "I tested Pluck for Skincare & Serums | Interactive AI TikTok Shop Host on camera so you do not waste money on hype.",
+      "score": 0.66,
+      "verdict": "weak"
+    },
+    {
+      "hook": "Three seconds is all Pluck for Skincare & Serums | Interactive AI TikTok Shop Host gets to prove it is worth it.",
+      "score": 0.24,
+      "verdict": "weak"
+    }
+  ],
+  "winner": "Stop scrolling if you still buy Pluck for Skincare & Serums | Interactive AI TikTok Shop Host without checking this.",
+  "checks": {
+    "readable": true,
+    "priceFound": true,
+    "hasCanonical": true,
+    "seoScore": 86
+  }
+}

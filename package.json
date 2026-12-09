@@ -1,0 +1,18 @@
+{
+  "name": "pluck-mcp-x402-starter",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Minimal, runnable starter for Pluck's MCP server and x402 ecommerce / TikTok Shop APIs",
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "demo": "node scripts/store-launch-audit.mjs https://plucklive.com/for/skincare",
+    "markdown": "node scripts/url-to-markdown.mjs https://plucklive.com/for/skincare",
+    "shopify": "node scripts/shopify-extract.mjs https://plucklive.com/for/skincare",
+    "seo": "node scripts/seo-geo-audit.mjs https://plucklive.com",
+    "hooks": "node scripts/tiktok-hook-scorer.mjs matcha",
+    "mcp": "node scripts/mcp-tools.mjs"
+  }
+}
